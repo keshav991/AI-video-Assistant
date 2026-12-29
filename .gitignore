@@ -1,0 +1,134 @@
+# ==========================================
+# AI Video Assistant - .gitignore
+# ==========================================
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# Environment variables and API secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+credentials.json
+.streamlit/secrets.toml
+
+# Python build and distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+pip-wheel-metadata/
+
+# Package manager cache
+.uv-cache/
+.pip-cache/
+
+# Downloaded audio and video files
+*.mp3
+*.mp4
+*.wav
+*.m4a
+*.webm
+*.ogg
+*.flac
+*.aac
+*.mkv
+*.avi
+*.mov
+*.opus
+*.part
+*.ytdl
+
+# Generated project data
+downloads/
+uploads/
+audio/
+videos/
+transcripts/
+outputs/
+exports/
+temp/
+tmp/
+
+# Vector databases and RAG storage
+chroma/
+chroma_db/
+chroma_data/
+vector_store/
+vectorstore/
+embeddings/
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.faiss
+
+# AI / ML models and weights
+models/
+model_cache/
+.cache/
+huggingface_cache/
+whisper_cache/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+*.ckpt
+*.gguf
+
+# Logs
+logs/
+*.log
+
+# Testing and code quality
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+.history/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# FFmpeg local binaries
+ffmpeg.exe
+ffprobe.exe
+ffplay.exe
+ffmpeg-bin/
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.old
+*.temp

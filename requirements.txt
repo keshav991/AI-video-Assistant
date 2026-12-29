@@ -1,0 +1,41 @@
+# AI Video Assistant
+# Recommended Python: 3.12
+
+# Audio / Video Processing
+yt-dlp
+pydub
+ffmpeg-python
+
+# Speech-to-Text
+faster-whisper
+
+# Translation (optional)
+deep-translator
+
+# LLM Orchestration
+langchain
+langchain-core
+langchain-community
+langchain-mistralai
+langchain-text-splitters
+
+# RAG Pipeline
+chromadb
+langchain-chroma
+sentence-transformers
+langchain-huggingface
+tiktoken
+
+# User Interface
+streamlit
+streamlit-extras
+watchdog
+
+# PDF Export
+reportlab
+
+# Utilities
+python-dotenv
+numpy
+tqdm
+requests
